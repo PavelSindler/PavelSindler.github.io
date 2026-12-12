@@ -4,6 +4,7 @@ title: Pavel Šindler
 ---
 
 # Pavel Šindler
+![Pavel Šindler](images/me.png)
 
 ## About me
 
