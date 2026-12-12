@@ -2,6 +2,11 @@
 layout: default
 title: Pavel Šindler
 ---
+<style>
+.site-header {
+    display: none;
+}
+</style>
 
 # Pavel Šindler
 ![Pavel Šindler](images/me.png)
