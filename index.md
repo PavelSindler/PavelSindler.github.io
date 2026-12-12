@@ -1,6 +1,6 @@
 ---
 layout: default
-title: null
+title: Pavel Sindler
 ---
 
 # Pavel Šindler
