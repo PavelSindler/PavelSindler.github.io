@@ -19,10 +19,10 @@ Firmware development for MK2 and MK3 3D printers (C/C++)
 **05/2019–09/2023 | Ekotechnika s.r.o.** (Karlík)  
 Project Management, Technical Support & Development 
 
-**04/2020–11/2022 | Trail-Guide** (Prague)  
+**04/2020–11/2022 | Trail Guide** (Prague)  
 Mountain Biking Instructor
 
-**11/2021 | TERRATEST s.r.o.**  
+**11/2021 | Terratest s.r.o.**  
 Weather station data visualization using Python
 
 **10/2022–03/2023 | Global Change Research Institute (CAS)**  
