@@ -13,7 +13,7 @@ Field: Electronics and Communication
 **08/2012–04/2016 | ON Semiconductor** (Rožnov pod Radhoštěm)  
 IC Design / Layout Engineer
 
-**10/2016–04/2019 | Prusa Research** (Praha)
+**10/2016–04/2019 | Prusa Research** (Praha)  
 Firmware development for MK2 and MK3 3D printers (C/C++)
 
 **05/2019–09/2023 | Ekotechnika s.r.o.** (Karlík)  
