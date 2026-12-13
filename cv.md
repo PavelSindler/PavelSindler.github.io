@@ -26,4 +26,4 @@ Mountain Biking Instructor
 Weather station data visualization using Python
 
 **10/2022–03/2023 | Global Change Research Institute (CAS)**  
-Design of wiring diagrams and CRBasic programming for Campbell Scientific-based monitoring stations
+Design of wiring diagrams and CRBasic programs for Campbell Scientific-based monitoring stations
