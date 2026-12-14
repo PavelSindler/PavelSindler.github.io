@@ -20,5 +20,3 @@ More information about my previous work experience can be found [here](cv.md)
 ## Contact
 - e-mail: pavel [dot] sindler [at] fel [dot] cvut [dot] cz
 - workplace address: Prague, Resslova 307/9 (entrance from Karlovo náměstí 13), room: E-220
-
-- <!-- trigger new Pages deployment -->
